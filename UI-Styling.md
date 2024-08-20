@@ -1,4 +1,5 @@
-* **Design Challenges:**
-> The UI styling, though not overly complex, presented its own set of challenges. Creating a design that is both aesthetically pleasing and user-friendly was key. I drew inspiration from popular URL shorteners, aiming for a clean, modern look that would be intuitive for users to navigate.
+> While the core functionality of a URL shortener is backend-driven, the user interface plays a crucial role in user experience. The goal was to create a clean, intuitive interface that allows users to easily shorten URLs and access statistics.
 
-> The process involved iterating through several design ideas, with a focus on simplicity and ease of use.
+## Design Inspiration and Implementation:
+* **UI Components:** The UI was designed with simplicity in mind, taking cues from popular URL shorteners. Key components included a minimalistic input form for URL submission, a dashboard for managing shortened URLs, and a simple display for viewing stats.
+* **Tailwind CSS Integration:** Tailwind CSS was used for styling, which allowed for rapid development of a responsive design. However, integrating Tailwind required careful configuration, particularly to ensure it worked seamlessly with the Rails asset pipeline.
